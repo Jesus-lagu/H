@@ -1,0 +1,65 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Título principal */
+h1 {
+    color: #ffffff;
+    background-color: #ff0000;
+    padding: 10px;
+    border-radius: 8px;
+    text-anchor: center;
+}
+
+/* Subtítulos */
+h2 {
+    color: #2c3e50;
+    margin-top: 30px;
+    border-left: 5px solid #00f829;
+    padding-left: 10px;
+}
+
+/* Tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Encabezados de tabla */
+thead th {
+    background-color: #3498db;
+    color: white;
+    padding: 10px;
+    text-transform: uppercase;
+}
+
+/* Filas de la tabla */
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Enlaces de imagen */
+a img {
+    transition: transform 0.3s ease;
+}
+
+a img:hover {
+    transform: scale(1.2);
+}
+
+/* Imagen de link */
+img {
+    border-radius: 5px;
+}
